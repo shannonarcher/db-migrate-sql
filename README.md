@@ -188,3 +188,4 @@ Add shortcuts to your `package.json`:
 
 MIT
 # db-migrate-sql
+# db-migrate-sql
