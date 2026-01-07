@@ -1,0 +1,48 @@
+{
+  "name": "@shannonarcher/db-migrate-sql",
+  "version": "1.0.0",
+  "description": "Simple SQL migration tool with rollback support for PostgreSQL",
+  "type": "module",
+  "bin": {
+    "db-migrate": "./bin/migrate.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "bin",
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "database",
+    "migration",
+    "postgres",
+    "postgresql",
+    "sql",
+    "rollback",
+    "schema",
+    "migrations"
+  ],
+  "author": "Shannon Archer",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "date-fns": "^3.0.0",
+    "pg": "^8.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shannonarcher/db-migrate-sql.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shannonarcher/db-migrate-sql/issues"
+  },
+  "homepage": "https://github.com/shannonarcher/db-migrate-sql#readme"
+}

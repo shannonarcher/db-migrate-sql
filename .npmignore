@@ -1,0 +1,13 @@
+.git/
+.gitignore
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+test/
+tests/
+*.test.js
+*.spec.js
