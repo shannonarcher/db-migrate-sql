@@ -187,3 +187,4 @@ Add shortcuts to your `package.json`:
 ## License
 
 MIT
+# db-migrate-sql
